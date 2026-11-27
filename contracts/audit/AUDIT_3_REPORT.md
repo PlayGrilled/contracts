@@ -55,7 +55,7 @@ one-signature wallet takeovers, and AI agents playing browser games.
 | RT3-L-6 | Info | Keys | EIP-7702: a delegated launch/poster wallet isn't the plain wallet we think | **Fixed** (both are checked for code before use) |
 | RT3-W-1 | Medium | Sign-in | A non-standard sign-in text was accepted, so wallets couldn't warn about phishing sites | **Fixed** (standard SIWE only; domain, URI, address, nonce and age checked) |
 | RT3-W-2 | Medium | Sessions | Sessions couldn't be revoked; a banned wallet's session kept working | **Fixed** (ban or `session_ver` ends every session at once) |
-| RT3-W-3 | Low | Sign-in | Ban check failed open if the database errored | **Fixed** (fails closed) |
+| RT3-W-3 | Low | Sign-in | Ban check failed open if the database errored | **Fixed** at sign-in (fails closed). Correction: later requests still failed open; fixed in Audit #4 (A4-04) |
 | RT3-W-4 | Low | Disputes | Parallel requests could beat the 3-a-week limit | **Fixed** (enforced in the database) |
 | RT3-W-5 | Low | Sign-in | A sign-in nonce could be reused for 10 minutes | **Fixed** (single-use) |
 | RT3-K-1 | Medium | Payday | Daylight saving shifted week numbers: one Big Wheel share unpaid in March, one paid twice in November | **Fixed** (DST-safe numbering; seasons built from week keys) |

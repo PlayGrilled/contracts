@@ -16,9 +16,9 @@ Play: https://www.grilledcheese.fun · Rules: https://www.grilledcheese.fun/rule
 https://www.grilledcheese.fun/docs right after. Anything claiming to be $GRILLED before then is fake.
 
 ## Audits
-Three self-audits by the team (not a paid firm), all published in [`contracts/audit/`](contracts/audit/):
+Three self-audits by the team plus an independent blind review (no paid firm yet), all published in [`contracts/audit/`](contracts/audit/):
 [Audit #1](contracts/audit/AUDIT_REPORT.md) · [Audit #2 (red team)](contracts/audit/AUDIT_2_REPORT.md) ·
-[Audit #3 (re-audit + red team)](contracts/audit/AUDIT_3_REPORT.md) · [How to rerun every layer](contracts/audit/AUDIT_RUNBOOK.md).
+[Audit #3 (re-audit + red team)](contracts/audit/AUDIT_3_REPORT.md) · [Audit #4 (independent blind review)](contracts/audit/AUDIT_4_REPORT.md) · [How to rerun every layer](contracts/audit/AUDIT_RUNBOOK.md).
 Tools: Slither, Foundry (unit, fuzz, invariants), Medusa, Halmos, Certora, Gambit mutation testing, Echidna, Base mainnet fork tests.
 
 ## Build and test
