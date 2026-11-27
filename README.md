@@ -29,7 +29,7 @@ BASE_RPC=https://mainnet.base.org forge test --match-path "test/fork/*"   # real
 ```
 
 ## Talk to us
-Questions and ideas: [Discussions](https://github.com/PlayGrilled/contracts/discussions). Security issues: please report
+Questions about the contracts: [Discussions](https://github.com/PlayGrilled/contracts/discussions). Game bugs and ideas: [PlayGrilled/kitchen](https://github.com/PlayGrilled/kitchen). Security issues: please report
 privately (see [SECURITY.md](SECURITY.md)), never in a public issue. X: [@PlayGrilled](https://x.com/PlayGrilled) ·
 Farcaster: [playgrilled](https://farcaster.xyz/playgrilled).
 
