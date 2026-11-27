@@ -1,0 +1,10 @@
+testMode: property
+prefix: "echidna_"
+testLimit: 100000
+seqLen: 60
+maxTimeDelay: 604800
+maxBlockDelay: 60480
+corpusDir: fuzz-corpus/echidna
+deployer: "0x30000"
+sender: ["0x10000", "0x20000", "0x30000"]
+cryticArgs: ["--foundry-compile-all"]

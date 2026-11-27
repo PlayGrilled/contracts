@@ -1,0 +1,8 @@
+{
+  "name": "grilled-contracts",
+  "private": true,
+  "description": "$GRILLED smart contracts (Base). Foundry project in contracts/; OpenZeppelin comes from npm.",
+  "license": "MIT",
+  "scripts": { "test": "cd contracts && forge test" },
+  "devDependencies": { "@openzeppelin/contracts": "5.6.1" }
+}

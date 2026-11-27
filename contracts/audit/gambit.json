@@ -1,0 +1,4 @@
+[
+  { "filename": "contracts/src/GrillPantry.sol", "sourceroot": ".", "solc": "solc-0.8.28", "solc_remappings": ["@openzeppelin/contracts=node_modules/@openzeppelin/contracts"], "contract": "GrillPantry", "outdir": "contracts/gambit_out/pantry" },
+  { "filename": "contracts/src/LpFeeLocker.sol", "sourceroot": ".", "solc": "solc-0.8.28", "solc_remappings": ["@openzeppelin/contracts=node_modules/@openzeppelin/contracts"], "contract": "LpFeeLocker", "outdir": "contracts/gambit_out/locker" }
+]

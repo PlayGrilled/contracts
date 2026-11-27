@@ -1,0 +1,10 @@
+GrillPantry done: killed 256 / survived 0 so far
+LpFeeLocker done: killed 268 / survived 0 so far
+GrillLauncher done: killed 396 / survived 0 so far
+killed 396 / survived 0
+--- Audit #3: GrillGenesis (new) ---
+SURVIVED GrillGenesis #7: 7,IfStatementMutation,contracts/src/GrillGenesis.sol,72:13,t.balanceOf(address(this)) != 0 || t.balanceOf(address(l)) != 0,false
+GrillGenesis done: killed 15 / survived 1 so far
+killed 15 / survived 1
+Note: GrillGenesis #7 removes the defensive 'nothing left behind' check after launch. It can't trigger (every token has already moved), so the mutant is equivalent in behaviour; the fork test asserts those balances directly.
+TOTAL: 411 / 412 killed (1 equivalent)

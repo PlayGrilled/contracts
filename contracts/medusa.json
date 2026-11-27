@@ -1,0 +1,27 @@
+{
+  "fuzzing": {
+    "workers": 8,
+    "timeout": 300,
+    "testLimit": 0,
+    "callSequenceLength": 60,
+    "corpusDirectory": "fuzz-corpus/medusa",
+    "targetContracts": ["PantryProps"],
+    "targetContractsBalances": ["0"],
+    "deployerAddress": "0x30000",
+    "senderAddresses": ["0x10000", "0x20000", "0x30000"],
+    "blockNumberDelayMax": 60480,
+    "blockTimestampDelayMax": 604800,
+    "testing": {
+      "stopOnFailedTest": true,
+      "testAllContracts": false,
+      "assertionTesting": { "enabled": false },
+      "propertyTesting": { "enabled": true, "testPrefixes": ["property_"] },
+      "optimizationTesting": { "enabled": false }
+    }
+  },
+  "compilation": {
+    "platform": "crytic-compile",
+    "platformConfig": { "target": ".", "solcVersion": "", "exportDirectory": "", "args": ["--foundry-compile-all"] }
+  },
+  "logging": { "level": "info", "logDirectory": "" }
+}
