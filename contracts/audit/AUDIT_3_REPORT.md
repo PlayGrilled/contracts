@@ -68,7 +68,7 @@ one-signature wallet takeovers, and AI agents playing browser games.
 | RT3-K-8 | Low | Supply chain | Loose version ranges; no `npm ci` | **Fixed**. None of the 2026 hijacked packages are present |
 | RT3-K-9 | Low | Site | No `script-src` in the content security policy | Open (planned) |
 | RT3-B-1 | High | Economy | 10–20 unlinked wallets get around the 10% daily cap and the 25% events cap | Open (owner decision: e.g. unverified wallets share one cap, or caps grow with days played) |
-| RT3-B-2 | High | Bots | A bot can plan a shift from its seed and score just under the review line (~2× an average human) | Known limit (Audit #2). The 85k line holds it to ~2×; more payday review signals planned |
+| RT3-B-2 | High | Bots | A bot can plan a shift from its seed and score just under the review line (~2× an average human) | Known limit (Audit #2). Held down by the score ceiling and human review; more payday review signals planned |
 | RT3-B-3 | Medium | Economy | Many wallets can sweep the cups; ties went to the "lowest" address | Ties **fixed** (earliest wins); cup design open (owner decision) |
 | RT3-B-4 | Medium | Payday | One exchange or bridge funding many players grouped strangers under one cap | **Fixed** (funders behind more than 10 players aren't grouped; listed for review) |
 | RT3-B-5 | Low | Game | Timing, pause and abandoned-shift abuse | No issue found |
