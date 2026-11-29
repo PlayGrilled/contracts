@@ -31,6 +31,7 @@ BASE_RPC=https://mainnet.base.org forge test --match-path "test/fork/*"   # real
 ## Talk to us
 Questions about the contracts: [Discussions](https://github.com/PlayGrilled/contracts/discussions). Game bugs and ideas: [PlayGrilled/kitchen](https://github.com/PlayGrilled/kitchen). Security issues: please report
 privately (see [SECURITY.md](SECURITY.md)), never in a public issue. X: [@PlayGrilled](https://x.com/PlayGrilled) ·
-Farcaster: [playgrilled](https://farcaster.xyz/playgrilled).
+Farcaster: [playgrilled](https://farcaster.xyz/playgrilled) · Telegram: [channel](https://t.me/PlayGrilled) and
+[Break Room chat](https://t.me/PlayGrilledBreakRoom).
 
 It's a meme coin for a game: no promised value.
