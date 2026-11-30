@@ -12,8 +12,19 @@ Play: https://www.grilledcheese.fun · Rules: https://www.grilledcheese.fun/rule
 | `GrillLauncher.sol` | Creates the 1% GRILLED/WETH pool at the planned price, adds the token-only position and locks it, in one call |
 | `GrillGenesis.sol` | The whole launch in ONE transaction: creates the token at an address nobody can predict (CREATE2, secret salt), the four contracts above, funds them and launches the pool. All or nothing |
 
-**Addresses:** created by the launch transaction on Sun Nov 29 2026, 6:00 pm PT (Base), and published on
-https://www.grilledcheese.fun/docs right after. Anything claiming to be $GRILLED before then is fake.
+**Live on Base** since Sun Nov 29 2026, 6:00 pm PT, in one transaction ([`0x27adff7d…126c`](https://basescan.org/tx/0x27adff7d483229920849ff14ded4ef787deff39eb0a976dbd1945ca7eeee126c), block 64068135). All verified on Basescan and Sourcify.
+
+| Contract | Address on Base (verified) |
+|---|---|
+| **$GRILLED token** | [`0x6e5117c8e05d79E87159e07f9e3b44F74B87d964`](https://basescan.org/token/0x6e5117c8e05d79E87159e07f9e3b44F74B87d964) |
+| GrillPantry (850M, players only) | [`0x19f11b11F6FAF8D1ea41a05B7866928626a19091`](https://basescan.org/address/0x19f11b11F6FAF8D1ea41a05B7866928626a19091#code) |
+| TeamVesting (50M) | [`0x6987CB1BaA6BddC96a665261cD4AcF817a40d0cF`](https://basescan.org/address/0x6987CB1BaA6BddC96a665261cD4AcF817a40d0cF#code) |
+| LpFeeLocker (liquidity locked forever) | [`0xA6167e277759E288F3Bfb7308CB446Fd520A160B`](https://basescan.org/address/0xA6167e277759E288F3Bfb7308CB446Fd520A160B#code) |
+| GrillLauncher | [`0x5bd0D2699c855411896B4A376E2C0b4cd5E4794B`](https://basescan.org/address/0x5bd0D2699c855411896B4A376E2C0b4cd5E4794B#code) |
+| GrillGenesis | [`0xB6F9770680eDE1855c07B885604BEb1c53F24209`](https://basescan.org/address/0xB6F9770680eDE1855c07B885604BEb1c53F24209#code) |
+| Uniswap v3 pool (1%, GRILLED/WETH) | [`0x4fFd7958d8d8961a47fAe06E86466B9B103809E0`](https://basescan.org/address/0x4fFd7958d8d8961a47fAe06E86466B9B103809E0) · LP #6706643 |
+
+Always check the token address against [grilledcheese.fun/about](https://www.grilledcheese.fun/about). Any other "$GRILLED" is fake.
 
 ## Audits
 Three self-audits by the team plus an independent blind review (no paid firm yet), all published in [`contracts/audit/`](contracts/audit/):
